@@ -1,0 +1,20 @@
+# Vérifie automatiquement que le code fonctionne à chaque modification.
+# Ce fichier est un "workflow" GitHub Actions : GitHub lance les tests
+# tout seul, sans rien installer sur le téléphone. Obligatoire ? Non, mais
+# il protège contre une modification qui casserait le parseur ou les calculs.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Lancer les tests (aucun accès réseau)
+        run: python -m unittest discover -s tests -v
