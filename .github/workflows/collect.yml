@@ -1,0 +1,55 @@
+# Collecte automatique des tirages Amigo, toutes les 15 minutes.
+# À chaque passage : télécharge la page FDJ du jour (1 requête), ajoute les
+# nouveaux tirages à data/draws.jsonl, recalcule stats + simulation papier,
+# puis enregistre le résultat dans le dépôt (commit automatique).
+#
+# Lancement manuel : onglet Actions > "collecte-amigo" > Run workflow.
+# Le champ "backfill_days" permet de récupérer jusqu'à 30 jours en arrière
+# (1 requête par jour, avec pause entre chaque : poli envers le site FDJ).
+#
+# Secrets optionnels (Settings > Secrets and variables > Actions) :
+# BRAINBOT_URL et ORCHESTRATOR_SECRET, pour envoyer le résumé à brainbot.
+# Sans eux, la collecte fonctionne quand même, le rapport est juste ignoré.
+name: collecte-amigo
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "Jours à récupérer (1 = aujourd'hui seulement, max 30)"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte-amigo
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter, mesurer, simuler (papier uniquement)
+        env:
+          BRAINBOT_URL: ${{ secrets.BRAINBOT_URL }}
+          ORCHESTRATOR_SECRET: ${{ secrets.ORCHESTRATOR_SECRET }}
+        run: python -m amigo.run --backfill "${{ inputs.backfill_days || 1 }}"
+      - name: Enregistrer les données dans le dépôt
+        run: |
+          git config user.name "bot-amigo"
+          git config user.email "bot-amigo@users.noreply.github.com"
+          git add data/draws.jsonl data/summary.md data/summary.json
+          if git diff --cached --quiet; then
+            echo "Aucun nouveau tirage."
+          else
+            git commit -m "data: tirages Amigo et résumé du $(date -u +%F)"
+            git push
+          fi
