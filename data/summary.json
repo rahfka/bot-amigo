@@ -1,0 +1,157 @@
+{
+  "stats": {
+    "nb_tirages": 10,
+    "frequences": {
+      "1": 7,
+      "2": 3,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 6,
+      "7": 4,
+      "8": 5,
+      "9": 6,
+      "10": 5,
+      "11": 4,
+      "12": 4,
+      "13": 2,
+      "14": 2,
+      "15": 5,
+      "16": 6,
+      "17": 4,
+      "18": 3,
+      "19": 6,
+      "20": 6,
+      "21": 4,
+      "22": 5,
+      "23": 4,
+      "24": 3,
+      "25": 4,
+      "26": 5,
+      "27": 4,
+      "28": 3
+    },
+    "chi2_uniformite": {
+      "chi2": 10.67,
+      "p": 0.9978823379270242,
+      "ddl": 27
+    },
+    "chi2_bleus": {
+      "chi2": 13.2,
+      "p": 0.987912564392191,
+      "ddl": 27
+    },
+    "chi2_jaunes": {
+      "chi2": 18.32,
+      "p": 0.8934350607198646,
+      "ddl": 27
+    },
+    "voisines": {
+      "moyenne_observee": 4.3,
+      "moyenne_theorique": 4.714,
+      "observees": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 3,
+        "4": 4,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0
+      },
+      "theoriques_pct": {
+        "0": 0.02,
+        "1": 0.45,
+        "2": 3.52,
+        "3": 13.19,
+        "4": 26.37,
+        "5": 29.53,
+        "6": 18.79,
+        "7": 6.71,
+        "8": 1.29,
+        "9": 0.12,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "chi2": 0.0,
+      "p": 1.0
+    },
+    "tirage_precedent": {
+      "recouvrement_moyen_observe": 5.111,
+      "recouvrement_moyen_theorique": 5.143,
+      "chi2": 0.0,
+      "p": 1.0
+    }
+  },
+  "simulation_papier": {
+    "hasard": {
+      "tirages_joues": 9,
+      "taux_gain": 0.1111,
+      "taux_gain_theorique": 0.3275,
+      "net_papier_eur": -16,
+      "roi": -0.8889,
+      "roi_theorique": -0.3297,
+      "ic95_net_par_tirage": [
+        -2.213,
+        -1.342
+      ],
+      "bat_le_hasard_ic95": false
+    },
+    "chauds_100": {
+      "tirages_joues": 9,
+      "taux_gain": 0.3333,
+      "taux_gain_theorique": 0.3275,
+      "net_papier_eur": -11,
+      "roi": -0.6111,
+      "roi_theorique": -0.3297,
+      "ic95_net_par_tirage": [
+        -2.007,
+        -0.437
+      ],
+      "bat_le_hasard_ic95": false
+    },
+    "froids_100": {
+      "tirages_joues": 9,
+      "taux_gain": 0.2222,
+      "taux_gain_theorique": 0.3275,
+      "net_papier_eur": 34,
+      "roi": 1.8889,
+      "roi_theorique": -0.3297,
+      "ic95_net_par_tirage": [
+        -7.065,
+        14.621
+      ],
+      "bat_le_hasard_ic95": false
+    },
+    "suites": {
+      "tirages_joues": 9,
+      "taux_gain": 0.3333,
+      "taux_gain_theorique": 0.3275,
+      "net_papier_eur": -12,
+      "roi": -0.6667,
+      "roi_theorique": -0.3297,
+      "ic95_net_par_tirage": [
+        -1.987,
+        -0.68
+      ],
+      "bat_le_hasard_ic95": false
+    },
+    "repetes_bleus": {
+      "tirages_joues": 9,
+      "taux_gain": 0.3333,
+      "taux_gain_theorique": 0.3275,
+      "net_papier_eur": -11,
+      "roi": -0.6111,
+      "roi_theorique": -0.3297,
+      "ic95_net_par_tirage": [
+        -2.007,
+        -0.437
+      ],
+      "bat_le_hasard_ic95": false
+    }
+  }
+}
