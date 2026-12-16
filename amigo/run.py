@@ -26,7 +26,20 @@ def _fmt_p(p):
 def construire_resume(tirages):
     s = stats.analyser(tirages)
     sim = simulator.simuler(tirages)
-    return {"stats": s, "simulation_papier": sim}
+    dates = sorted({str(t.get("date") or "")[:10] for t in tirages if t.get("date")})
+    dernier_jour = dates[-1] if dates else None
+    collecte = {
+        "nb_tirages": len(tirages),
+        "premier_jour": dates[0] if dates else None,
+        "dernier_jour": dernier_jour,
+        "tirages_dernier_jour": (
+            sum(1 for t in tirages if str(t.get("date") or "")[:10] == dernier_jour)
+            if dernier_jour
+            else 0
+        ),
+        "jours_couverts": len(dates),
+    }
+    return {"collecte": collecte, "stats": s, "simulation_papier": sim}
 
 
 def resume_markdown(resume):
