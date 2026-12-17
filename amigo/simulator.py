@@ -103,3 +103,22 @@ def simuler(tirages, graine=20261216):
             "bat_le_hasard_ic95": (moyenne - marge) > 0,
         }
     return resultats
+
+
+def choix_papier(tirages):
+    """Grille que chaque stratégie jouerait au PROCHAIN tirage (papier).
+
+    Purement descriptif : ces grilles servent à mesurer les stratégies,
+    pas à jouer. L'espérance d'un ticket Amigo de 2 € est d'environ
+    -0,66 € quelle que soit la grille (voir payouts.py).
+    La graine dépend du nombre de tirages pour rester stable entre deux
+    résumés sans nouveau tirage.
+    """
+    tirages = sorted(tirages, key=lambda t: (t["date"], t["numero"]))
+    if not tirages:
+        return {}
+    choix = {}
+    for nom, strategie in STRATEGIES.items():
+        rng = random.Random(f"choix-{nom}-{len(tirages)}")
+        choix[nom] = {"grille": strategie(tirages, rng)}
+    return choix
