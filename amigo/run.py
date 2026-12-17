@@ -39,7 +39,29 @@ def construire_resume(tirages):
         ),
         "jours_couverts": len(dates),
     }
-    return {"collecte": collecte, "stats": s, "simulation_papier": sim}
+    choix = simulator.choix_papier(tirages)
+    for nom, c in choix.items():
+        bilan = sim.get(nom) or {}
+        c["net_papier_eur"] = bilan.get("net_papier_eur")
+        c["roi"] = bilan.get("roi")
+        c["tirages_joues"] = bilan.get("tirages_joues")
+    dernier = tirages[-1] if tirages else None
+    return {
+        "collecte": collecte,
+        "stats": s,
+        "simulation_papier": sim,
+        "choix_papier": choix,
+        "dernier_tirage": (
+            {
+                "date": dernier.get("date"),
+                "numero": dernier.get("numero"),
+                "bleus": dernier.get("bleus"),
+                "jaunes": dernier.get("jaunes"),
+            }
+            if dernier
+            else None
+        ),
+    }
 
 
 def resume_markdown(resume):
