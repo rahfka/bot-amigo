@@ -1,60 +1,60 @@
 {
   "collecte": {
-    "nb_tirages": 1986,
+    "nb_tirages": 1989,
     "premier_jour": "2026-12-10",
     "dernier_jour": "2026-12-17",
-    "tirages_dernier_jour": 236,
+    "tirages_dernier_jour": 239,
     "jours_couverts": 8
   },
   "stats": {
-    "nb_tirages": 1986,
+    "nb_tirages": 1989,
     "frequences": {
-      "1": 855,
-      "2": 897,
-      "3": 898,
+      "1": 856,
+      "2": 899,
+      "3": 899,
       "4": 800,
       "5": 894,
       "6": 833,
-      "7": 870,
-      "8": 855,
-      "9": 834,
-      "10": 852,
-      "11": 887,
-      "12": 812,
-      "13": 895,
-      "14": 824,
-      "15": 828,
-      "16": 808,
-      "17": 871,
-      "18": 884,
-      "19": 848,
+      "7": 871,
+      "8": 857,
+      "9": 835,
+      "10": 853,
+      "11": 888,
+      "12": 814,
+      "13": 898,
+      "14": 825,
+      "15": 829,
+      "16": 809,
+      "17": 873,
+      "18": 887,
+      "19": 851,
       "20": 809,
-      "21": 859,
-      "22": 851,
-      "23": 827,
-      "24": 805,
-      "25": 838,
-      "26": 887,
-      "27": 872,
+      "21": 860,
+      "22": 852,
+      "23": 828,
+      "24": 806,
+      "25": 841,
+      "26": 888,
+      "27": 874,
       "28": 839
     },
     "chi2_uniformite": {
-      "chi2": 30.21,
-      "p": 0.30498763596429856,
+      "chi2": 30.78,
+      "p": 0.2802132740207899,
       "ddl": 27
     },
     "chi2_bleus": {
-      "chi2": 23.62,
-      "p": 0.6511161026727174,
+      "chi2": 24.02,
+      "p": 0.6292840005939907,
       "ddl": 27
     },
     "chi2_jaunes": {
-      "chi2": 28.88,
-      "p": 0.36697056150171514,
+      "chi2": 29.32,
+      "p": 0.3455194537388074,
       "ddl": 27
     },
     "voisines": {
-      "moyenne_observee": 4.681,
+      "moyenne_observee": 4.683,
       "moyenne_theorique": 4.714,
       "observees": {
         "0": 0,
@@ -62,9 +62,9 @@
         "2": 87,
         "3": 266,
         "4": 524,
-        "5": 583,
-        "6": 362,
-        "7": 129,
+        "5": 584,
+        "6": 363,
+        "7": 130,
         "8": 28,
         "9": 1,
         "10": 0,
@@ -84,78 +84,78 @@
         "10": 0.0,
         "11": 0.0
       },
-      "chi2": 5.98,
-      "p": 0.5421902730908086
+      "chi2": 5.84,
+      "p": 0.5584916860687312
     },
     "tirage_precedent": {
-      "recouvrement_moyen_observe": 5.172,
+      "recouvrement_moyen_observe": 5.174,
       "recouvrement_moyen_theorique": 5.143,
-      "chi2": 6.64,
-      "p": 0.4668265501227934
+      "chi2": 6.61,
+      "p": 0.4701126468876936
     }
   },
   "simulation_papier": {
     "hasard": {
-      "tirages_joues": 1985,
-      "taux_gain": 0.3179,
+      "tirages_joues": 1988,
+      "taux_gain": 0.3184,
       "taux_gain_theorique": 0.3275,
-      "net_papier_eur": -943,
-      "roi": -0.2375,
+      "net_papier_eur": -944,
+      "roi": -0.2374,
       "roi_theorique": -0.3297,
       "ic95_net_par_tirage": [
-        -1.024,
-        0.074
+        -1.023,
+        0.073
       ],
       "bat_le_hasard_ic95": false
     },
     "chauds_100": {
-      "tirages_joues": 1985,
-      "taux_gain": 0.3224,
+      "tirages_joues": 1988,
+      "taux_gain": 0.3219,
       "taux_gain_theorique": 0.3275,
-      "net_papier_eur": -1314,
-      "roi": -0.331,
+      "net_papier_eur": -1320,
+      "roi": -0.332,
       "roi_theorique": -0.3297,
       "ic95_net_par_tirage": [
-        -0.885,
-        -0.439
+        -0.886,
+        -0.442
       ],
       "bat_le_hasard_ic95": false
     },
     "froids_100": {
-      "tirages_joues": 1985,
-      "taux_gain": 0.3249,
+      "tirages_joues": 1988,
+      "taux_gain": 0.3244,
       "taux_gain_theorique": 0.3275,
-      "net_papier_eur": -1185,
-      "roi": -0.2985,
+      "net_papier_eur": -1191,
+      "roi": -0.2995,
       "roi_theorique": -0.3297,
       "ic95_net_par_tirage": [
-        -0.817,
-        -0.377
+        -0.819,
+        -0.379
       ],
       "bat_le_hasard_ic95": false
     },
     "suites": {
-      "tirages_joues": 1985,
-      "taux_gain": 0.3264,
+      "tirages_joues": 1988,
+      "taux_gain": 0.327,
       "taux_gain_theorique": 0.3275,
-      "net_papier_eur": -1488,
-      "roi": -0.3748,
+      "net_papier_eur": -1477,
+      "roi": -0.3715,
       "roi_theorique": -0.3297,
       "ic95_net_par_tirage": [
-        -0.946,
-        -0.553
+        -0.94,
+        -0.546
       ],
       "bat_le_hasard_ic95": false
     },
     "repetes_bleus": {
-      "tirages_joues": 1985,
-      "taux_gain": 0.333,
+      "tirages_joues": 1988,
+      "taux_gain": 0.3335,
       "taux_gain_theorique": 0.3275,
-      "net_papier_eur": -1456,
-      "roi": -0.3668,
+      "net_papier_eur": -1457,
+      "roi": -0.3664,
       "roi_theorique": -0.3297,
       "ic95_net_par_tirage": [
-        -0.914,
+        -0.913,
         -0.553
       ],
       "bat_le_hasard_ic95": false
@@ -164,93 +164,93 @@
   "choix_papier": {
     "hasard": {
       "grille": [
+        2,
+        3,
         8,
-        9,
-        10,
-        22,
-        25,
-        26,
+        12,
+        14,
+        21,
         27
       ],
-      "net_papier_eur": -943,
-      "roi": -0.2375,
-      "tirages_joues": 1985
+      "net_papier_eur": -944,
+      "roi": -0.2374,
+      "tirages_joues": 1988
     },
     "chauds_100": {
       "grille": [
         2,
         6,
         10,
-        14,
+        13,
         17,
-        21,
+        18,
         28
       ],
-      "net_papier_eur": -1314,
-      "roi": -0.331,
-      "tirages_joues": 1985
+      "net_papier_eur": -1320,
+      "roi": -0.332,
+      "tirages_joues": 1988
     },
     "froids_100": {
       "grille": [
         1,
         4,
         7,
+        16,
         20,
         22,
-        25,
         27
       ],
-      "net_papier_eur": -1185,
-      "roi": -0.2985,
-      "tirages_joues": 1985
+      "net_papier_eur": -1191,
+      "roi": -0.2995,
+      "tirages_joues": 1988
     },
     "suites": {
       "grille": [
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
       ],
-      "net_papier_eur": -1488,
-      "roi": -0.3748,
-      "tirages_joues": 1985
+      "net_papier_eur": -1477,
+      "roi": -0.3715,
+      "tirages_joues": 1988
     },
     "repetes_bleus": {
       "grille": [
-        4,
         7,
-        9,
-        13,
+        8,
+        11,
         14,
-        24,
-        26
+        16,
+        18,
+        23
       ],
-      "net_papier_eur": -1456,
-      "roi": -0.3668,
-      "tirages_joues": 1985
+      "net_papier_eur": -1457,
+      "roi": -0.3664,
+      "tirages_joues": 1988
     }
   },
   "dernier_tirage": {
     "date": "2026-12-17",
-    "numero": 236,
+    "numero": 239,
     "bleus": [
-      4,
       7,
-      9,
-      13,
+      8,
+      11,
       14,
-      24,
-      26
-    ],
-    "jaunes": [
-      5,
-      10,
-      15,
+      16,
       18,
       23
+    ],
+    "jaunes": [
+      13,
+      15,
+      17,
+      19,
+      25
     ]
   }
 }
